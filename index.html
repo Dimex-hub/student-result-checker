@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Student Result Checker</h2>
+
+        <form action="index.php" method="POST">
+
+            <label>Student Name</label>
+            <input type="text" name="name" required>
+
+            <label>Matric Number</label>
+            <input type="text" name="matric" required>
+
+            <label>Department</label>
+            <input type="text" name="department" required>
+
+            <label>Score</label>
+            <input type="number" name="score" min="0" max="100" required>
+
+            <button type="submit">Check Result</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
