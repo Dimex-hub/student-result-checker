@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Student Result Checker</h2>
+
+        <form id="resultForm">
+
+            <label>Student Name</label>
+            <input type="text" id="studentName" required>
+
+            <label>Matric Number</label>
+            <input type="text" id="matricNumber" required>
+
+            <label>Department</label>
+            <input type="text" id="department" required>
+
+            <p class="info-text">Score will be generated randomly between 1 and 100.</p>
+
+            <button type="submit">Check Result</button>
+
+        </form>
+
+        <div id="resultArea"></div>
+    </div>
+</body>
+</html>
